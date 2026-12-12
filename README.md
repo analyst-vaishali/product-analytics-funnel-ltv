@@ -3,7 +3,7 @@
 An end-to-end product analytics portfolio project analyzing user funnel progression, monthly buyer cohort retention, and acquisition channel lifetime value (LTV) using **Python**, **DuckDB (SQL)**, and **Tableau Public**.
 
 🔗 **[View Interactive Dashboard on Tableau Public](YOUR_TABLEAU_PUBLIC_URL)**
-![Dashboard Preview](dashboard_preview.png)
+![Dashboard Preview](dashboard/dashboard_preview.png)
 
 ---
 
