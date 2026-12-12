@@ -54,7 +54,7 @@ product-analytics-funnel-ltv/
 │   ├── conversion_funnel.csv
 │   ├── cohort_retention.csv
 │   └── channel_ltv.csv
-├── notebooks/
+├── notebook/
 │   └── generate_product_analytics_data.ipynb
 └── sql/
     ├── 01_data_quality.sql
