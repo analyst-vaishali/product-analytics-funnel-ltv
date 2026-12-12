@@ -1,0 +1,6 @@
+step_order,stage,users,pct_of_landing,step_conversion_pct,drop_off_from_prev_pct
+1,1. Landing,25000.0,100.0,,
+2,2. Product View,17016.0,68.06,68.06,31.94
+3,3. Account Signup,7169.0,28.68,42.13,57.87
+4,4. Add to Cart,2781.0,11.12,38.79,61.21
+5,5. Purchase,1345.0,5.38,48.36,51.64
